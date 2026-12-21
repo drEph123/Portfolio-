@@ -1,0 +1,8 @@
+{
+  "name": "kelvin-portfolio",
+  "private": true,
+  "scripts": {
+    "build": "echo \"No build step needed\"",
+    "deploy": "wrangler deploy"
+  }
+}
