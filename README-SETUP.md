@@ -11,8 +11,8 @@ It is a simple website with no database or settings needed.
 
 ## 2. Publish it on Cloudflare
 1. On dash.cloudflare.com, go to **Workers & Pages**, click **Create application**, then **Import a repository**.
-2. Pick `kelvin-portfolio`. **Project name:** `kelvin-portfolio` (exactly). **Build command:** empty. **Deploy command:** `npx wrangler deploy`. Click **Deploy**.
-3. You get a link like `https://kelvin-portfolio.YOURNAME.workers.dev`. **This is the link you share.**
+2. Pick `kelvin-portfolio`. **Project name:** `portfolio` (exactly). **Build command:** empty. **Deploy command:** `npx wrangler deploy`. Click **Deploy**.
+3. You get a link like `https://portfolio.kelvinmuiga727.workers.dev`. **This is the link you share.**
 
 ## 3. Connect it to your services website
 Once your services website is live (see its own guide), copy its link. Then:
@@ -28,5 +28,5 @@ All the "Services site", "Visit my services website" and tool buttons now open y
 The portfolio's chat assistant also uses the AI on your services website automatically.
 
 ## If the build fails
-- **"must match the name of your Worker"**: the project name must be exactly `kelvin-portfolio` (or change `"name"` in `wrangler.jsonc` to match).
+- **"must match the name of your Worker"**: the project name must be exactly `portfolio` (or change `"name"` in `wrangler.jsonc` to match).
 - **"Missing entry-point" / assets directory does not exist**: the files are inside an extra folder, or `public` didn't upload. Re-upload from a computer.
